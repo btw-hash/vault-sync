@@ -155,4 +155,4 @@ PRs welcome. Keep scope tight: no bidirectional sync, no database mirrors, no "a
 
 ---
 
-Built with ❤ by [BTW Studio](https://btw-studio.fly.dev). Sister projects: [Claude Agents Marketplace](https://agents-btw-studio.fly.dev) · [btw-agents-pack](https://github.com/workmailan8n-hash/btw-agents-pack).
+Built with ❤ by [BTW Studio](https://btw-studio.fly.dev). Sister projects: [Claude Agents Marketplace](https://agents-btw-studio.fly.dev) · [btw-agents-pack](https://github.com/btw-hash/btw-agents-pack).
