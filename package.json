@@ -34,11 +34,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/workmailan8n-hash/vault-sync.git"
+    "url": "git+https://github.com/btw-hash/vault-sync.git"
   },
-  "homepage": "https://github.com/workmailan8n-hash/vault-sync#readme",
+  "homepage": "https://github.com/btw-hash/vault-sync#readme",
   "bugs": {
-    "url": "https://github.com/workmailan8n-hash/vault-sync/issues"
+    "url": "https://github.com/btw-hash/vault-sync/issues"
   },
   "engines": {
     "node": ">=20"
